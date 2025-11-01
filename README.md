@@ -18,15 +18,16 @@ A simple, secure, and responsive password generator built entirely with **HTML, 
 ## 🚀 How to Run the Project
 
 1.  **View and Use Online:**
-    ```
     https://passwordgenerator-preview.netlify.app/
-    ```
+
 2.  **Clone the Repository:**
-    ```
+    ```bash
     git clone https://github.com/Michele20488/password-generator
     ```
+
 3.  **Open in a Browser:**
     Open the **`index.html`** file directly in your web browser (Chrome, Firefox, etc.) to start the app.
+
 4.  **Generate Secure Passwords!**
 
 ## 💡 Development Notes
