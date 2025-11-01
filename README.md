@@ -19,10 +19,10 @@ A simple, secure, and responsive password generator built entirely with **HTML, 
 
 1.  **View and Use Online:**
     ```
-    COMING
+    https://passwordgenerator-preview.netlify.app/
     ```
 2.  **Clone the Repository:**
-    ```bash
+    ```
     git clone https://github.com/Michele20488/password-generator
     ```
 3.  **Open in a Browser:**
